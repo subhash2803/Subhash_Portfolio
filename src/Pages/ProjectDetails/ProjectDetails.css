@@ -1,0 +1,177 @@
+/* ===== Overall Layout ===== */
+.onepager-container {
+  display: flex;
+  justify-content: center;
+  padding: 60px; /* ⬆️ more padding for breathing space */
+  background-color: #0b1a2e; /* Dark background */
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  color: #f1f1f1;
+}
+
+.onepager-card {
+  background-color: #10233e;
+  border: 2px solid #f59e0b;
+  border-radius: 20px;
+  padding: 70px; /* ⬆️ more padding inside */
+  max-width: 1300px; /* ⬆️ slightly wider */
+  width: 100%;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.5);
+}
+
+/* ===== Website link ===== */
+.onepager-website {
+  text-align: right;
+  font-size: 22px; /* ⬆️ bigger */
+  font-weight: 500;
+  color: #bbb;
+  margin-bottom: 25px;
+}
+
+/* ===== Header Section ===== */
+.onepager-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 70px; /* ⬆️ more spacing */
+  gap: 40px;
+}
+
+.onepager-header-left {
+  flex: 1;
+}
+
+.brandgen-title {
+  font-size: 60px; /* ⬆️ much bigger main title */
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 12px;
+}
+
+.brandgen-subtitle {
+  font-size: 34px; /* ⬆️ bigger subtitle */
+  font-weight: 600;
+  color: #f59e0b;
+  margin-bottom: 35px;
+}
+
+.onepager-text {
+  font-size: 24px; /* ⬆️ bigger paragraph text */
+  line-height: 1.9;
+  margin-bottom: 25px;
+  color: #d9e2ec;
+}
+
+.onepager-image img {
+  width: 360px; /* ⬆️ bigger image */
+  height: 360px; /* ⬆️ bigger image */
+  border-radius: 50%;
+  border: 6px solid #f59e0b;
+  object-fit: cover;
+  display: block;
+}
+
+/* ===== Section Titles ===== */
+.section-title {
+  font-size: 32px; /* ⬆️ larger section headers */
+  font-weight: bold;
+  color: #f59e0b;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* ===== Value Propositions ===== */
+.onepager-section {
+  margin-bottom: 80px; /* ⬆️ more spacing between sections */
+}
+
+/* ===== How it Works ===== */
+.how-it-works .steps {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.step-item {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.step-number {
+  width: 55px; /* ⬆️ bigger step circle */
+  height: 55px;
+  border-radius: 50%;
+  background-color: #f59e0b;
+  color: #0b1a2e;
+  font-size: 22px; /* ⬆️ larger number */
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.step-item p {
+  font-size: 22px; /* ⬆️ bigger step text */
+  color: #d9e2ec;
+  margin: 0;
+}
+
+/* ===== Game Highlights / Pricing ===== */
+.pricing .pricing-plan {
+  margin-bottom: 35px;
+}
+
+.plan-title {
+  font-size: 26px; /* ⬆️ larger highlight title */
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+
+.plan-text {
+  font-size: 22px; /* ⬆️ larger supporting text */
+  color: #d9e2ec;
+}
+/*==========================================================================================================================
+/* ===== Second Page Layout ===== */
+.second-page {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2x2 grid */
+  gap: 40px;
+  padding: 60px;
+  background-color: #0b1a2e;
+}
+
+.portrait-box {
+  background-color: #10233d;
+  padding: 20px;
+  border-radius: 16px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+
+  border: 3px solid gold; /* 🔥 gold border */
+}
+
+.portrait-box img {
+  width: 80%;
+  height: auto; /* keeps aspect ratio */
+  border-radius: 12px;
+  margin-bottom: 15px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.portrait-box-title {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: gold; /* title matches border */
+}
+
+.portrait-box-text {
+  font-size: 18px;
+  line-height: 1.5;
+}
